@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "holylois-auth-ui",
+  "version": "1.2.0",
+  "name": "Holy Lois Login",
+  "description": "A masked password form backed by server EasyAuth and simple durability tooltips. No saved credentials.",
+  "authors": [
+    "Holy Lois"
+  ],
+  "contact": {
+    "homepage": "https://holylois.com",
+    "sources": "https://github.com/holylois/HLMC-Reborn-Packaging-Lab",
+    "issues": "https://holylois.com/support"
+  },
+  "icon": "icon.png",
+  "environment": "client",
+  "license": "MIT",
+  "entrypoints": {
+    "client": [
+      "holylois.auth.HolyLoisAuthClient"
+    ]
+  },
+  "mixins": [
+    "holylois-auth-ui.mixins.json"
+  ],
+  "depends": {
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabricloader": ">=0.19.5",
+    "fabric-api": "*",
+    "voicechat": ">=2.6.24",
+    "holylois-extras": ">=1.6.3"
+  },
+  "custom": {
+    "modmenu": {
+      "parent": "holylois-extras",
+      "links": {
+        "modmenu.discord": "https://holylois.com/discord",
+        "modmenu.donate": "https://holylois.com/donate"
+      }
+    }
+  }
+}

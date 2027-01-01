@@ -1,0 +1,1124 @@
+{
+  "schema": 1,
+  "version": "2.2.0",
+  "minecraft": "26.3",
+  "fabric": "0.19.5",
+  "java": 25,
+  "server": "play.holylois.com",
+  "files": [
+    {
+      "path": "mods/3d-armor-0.9.4.2-mod.jar",
+      "url": "https://cdn.modrinth.com/data/XhxKIfGG/versions/ap0X7Uod/3d-armor-0.9.4.2-mod.jar",
+      "size": 306454,
+      "sha256": "c2f2cf8fd2d7a276e63af47fc178faf44c7966a567342863fb94b9e1e45edfd4",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/AdvancementPlaques-26.3-fabric-1.7.3.jar",
+      "url": "https://cdn.modrinth.com/data/9NM0dXub/versions/CWKBEIsY/AdvancementPlaques-26.3-fabric-1.7.3.jar",
+      "size": 196090,
+      "sha256": "fe1b6bc1de2ef3c94f3155a47443a74bbe41f562a155c056fd6171850f815382",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/amber-fabric-11.7.0+26.3.jar",
+      "url": "https://cdn.modrinth.com/data/vjGZJDu5/versions/ucZoxrgT/amber-fabric-11.7.0%2B26.3.jar",
+      "size": 419359,
+      "sha256": "04868ddaffd0007bda4e6ab5b8369a23aab509639bf399ff67518646e8692bef",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/AmbientSounds_FABRIC_v6.3.11_mc26.3.jar",
+      "url": "https://cdn.modrinth.com/data/fM515JnW/versions/LFUkYKC1/AmbientSounds_FABRIC_v6.3.11_mc26.3.jar",
+      "size": 84825097,
+      "sha256": "5e9677b06ed2ada8108b42e1d78355853b5193565d61af3c9509981344fa1a73",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/appleskin-fabric-mc26.3-3.0.10.jar",
+      "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/PHjDtQay/appleskin-fabric-mc26.3-3.0.10.jar",
+      "size": 180194,
+      "sha256": "cb05087c39f0d860611aa1fae7cf63560214d1b71378a7c903c18dc370b5c3ce",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/architectury-fabric-22.0.5.jar",
+      "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/1pMaB6So/architectury-fabric-22.0.5.jar",
+      "size": 622542,
+      "sha256": "c6a60979f75fdf07a97971711b42529bc84cd7e4c873625d2ce0faf34278ecda",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/BetterAdvancements-Fabric-26.3-0.6.0.78.jar",
+      "url": "https://cdn.modrinth.com/data/Q2OqKxDG/versions/Y2FyQ15a/BetterAdvancements-Fabric-26.3-0.6.0.78.jar",
+      "size": 105885,
+      "sha256": "7db7bbe826e0e1b008facc1a0068f0fc34154be05a24adbdeae1add51054ff3a",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/chatanimation-fabric-1.3.5+mc26.3.jar",
+      "url": "https://cdn.modrinth.com/data/DnNYdJsx/versions/QZcotIcS/chatanimation-fabric-1.3.5%2Bmc26.3.jar",
+      "size": 433526,
+      "sha256": "912ca51796cf72c12109c4fe851ea14a0781872bcaad8db34e75e823d407dcad",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/cloth-config-fabric-26.3.159.jar",
+      "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/fg2uyxOW/cloth-config-fabric-26.3.159.jar",
+      "size": 1135009,
+      "sha256": "1716b9964f90d2b885f9bd3887f8824b71b55c32a4123a5853486e722f7c2e4b",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/Clumps-fabric-26.3-26.3.2.jar",
+      "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/J4I1wxJZ/Clumps-fabric-26.3-26.3.2.jar",
+      "size": 20154,
+      "sha256": "8c72b1505a11ad93ed19b5a914eb6a036da92eb323d58da288bef36c19ed7624",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/continuity-3.0.1+26.3.jar",
+      "url": "https://cdn.modrinth.com/data/1IjD5062/versions/Jt2sCWTQ/continuity-3.0.1%2B26.3.jar",
+      "size": 1002033,
+      "sha256": "429fb0946118e86cce8ace8b57d07e1971088fb3f8115439bb0f2f12df14f511",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/Controlling-fabric-26.3-26.3.4.jar",
+      "url": "https://cdn.modrinth.com/data/xv94TkTM/versions/V6AbRm67/Controlling-fabric-26.3-26.3.4.jar",
+      "size": 87230,
+      "sha256": "5035cb0b29ad3b2e8513b3de061d90c00cd1e5d3a816f9ef22efd6cff74e0611",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/coolrain-1.4.0-26.3.jar",
+      "url": "https://cdn.modrinth.com/data/iDyqnQLT/versions/K9R06E1l/coolrain-1.4.0-26.3.jar",
+      "size": 4140002,
+      "sha256": "dc0eedebaf731ce628f2d6b0257b9b86c7f767b7db2da3fdcaece2827eda9f78",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/CreativeCore_FABRIC_v2.14.19_mc26.3.jar",
+      "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/GO707F1h/CreativeCore_FABRIC_v2.14.19_mc26.3.jar",
+      "size": 1387788,
+      "sha256": "2022bc57161e62ca670af133b29747676b30ffe6e37176a398f5d8abecea419b",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/dynamic-fps-3.11.10+minecraft-26.3.0-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/Jwq069rR/dynamic-fps-3.11.10%2Bminecraft-26.3.0-fabric.jar",
+      "size": 189474,
+      "sha256": "a186d7cdfa3738935cb8425026d118013916fdcfbc060e4397d22368d0bb6594",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/DistantHorizons-3.3.4-26.3-fabric-neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/uCdwusMi/versions/TGgEbP9A/DistantHorizons-3.3.4-26.3-fabric-neoforge.jar",
+      "size": 28476894,
+      "sha256": "ba3e5c85a765a109219831df99b99ef5cfcdee05b2dfa6796116993bd48d3947",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/easyanvils-v26.3.1-mc26.3.x+fabric.jar",
+      "url": "https://cdn.modrinth.com/data/OZBR5JT5/versions/Unluz4cP/easyanvils-v26.3.1-mc26.3.x%2Bfabric.jar",
+      "size": 115499,
+      "sha256": "a676c7175d8c9c2ac2d663a0597ec99bb382ef44df9076f5cffe394c7f9ebb13",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/easymagic-v26.3.0-mc26.3.x+fabric.jar",
+      "url": "https://cdn.modrinth.com/data/9hx3AbJM/versions/JvKuwM5d/easymagic-v26.3.0-mc26.3.x%2Bfabric.jar",
+      "size": 123328,
+      "sha256": "14457d1a32fb2080428746f79cc6b531ad30fad3c4fbc59539b1a1a791184de7",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/elytra_physics-fabric-2.6.3_mc26.3.jar",
+      "url": "https://cdn.modrinth.com/data/jfvCMH0K/versions/gWeGx7Ew/elytra_physics-fabric-2.6.3_mc26.3.jar",
+      "size": 481083,
+      "sha256": "40de7830aa5b9a87ba42faf5330144819502b0b41d7271f4189f07ba532b3c5c",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/EnchantmentDescriptions-fabric-MC26.3-26.3.0.2.jar",
+      "url": "https://cdn.modrinth.com/data/UVtY3ZAC/versions/uZf2qbql/EnchantmentDescriptions-fabric-MC26.3-26.3.0.2.jar",
+      "size": 81219,
+      "sha256": "83afc7f920f3d8873d3e2ce805ad9922b3b165b967ef8ed35eda4a5bdefe3227",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/enhancedblockentities-0.13.1+26.3-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/vpenrdOI/versions/vhH2bwq7/enhancedblockentities-0.13.1%2B26.3-fabric.jar",
+      "size": 242764,
+      "sha256": "5a8a0461aa6da5104a0a6eaac8a60805de1d6c97248b8535a55c0e73eb03cfc9",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/entity_model_features-3.3.12-26.3-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/vF6qLXsA/entity_model_features-3.3.12-26.3-fabric.jar",
+      "size": 665386,
+      "sha256": "4a8b04d26c94909a3ba9f08972fb475e7d39f715f666f99a294017baaa37cb69",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/entity_texture_features-7.2.6-26.3-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/OOEycXyN/entity_texture_features-7.2.6-26.3-fabric.jar",
+      "size": 793054,
+      "sha256": "9ae73892099aa759e0cfc0ccb1fcba3986e27a7c743ad5832310ba8ca58f644a",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/entityculling-fabric-1.11.3-mc26.3.jar",
+      "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/X1g3VhTx/entityculling-fabric-1.11.3-mc26.3.jar",
+      "size": 1508547,
+      "sha256": "d2f80514ee3382b1fa7afda4df762df50743226e3cd320b829ee507357aeafbc",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/EuphoriaPatcher-1.10.5-r5.9.3-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/4H6sumDB/versions/YYczPGkW/EuphoriaPatcher-1.10.5-r5.9.3-fabric.jar",
+      "size": 4602936,
+      "sha256": "f6be638d63462d765004d08f912a105db981dc6a24ba2dd6b5e22b5fab416589",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/fabric-api-0.164.0+26.3.jar",
+      "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/LEklt8GT/fabric-api-0.164.0%2B26.3.jar",
+      "size": 1775592,
+      "sha256": "5a75198715a50a86787658617b03b97da9936d32df04896748c12135ba709de3",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/fabric-language-kotlin-1.14.2+kotlin.2.4.21.jar",
+      "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/SKW1BTL3/fabric-language-kotlin-1.14.2%2Bkotlin.2.4.21.jar",
+      "size": 8142878,
+      "sha256": "fbdbf5286ab9d65fedb49e6e01c15e338ae303eb7b9d8c7423d0a9bcfe526ef9",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/fallingleaves-2.0.8+26.3.jar",
+      "url": "https://cdn.modrinth.com/data/WhbRG4iK/versions/5i0SxXxj/fallingleaves-2.0.8%2B26.3.jar",
+      "size": 181764,
+      "sha256": "0cd1fe186a3353fb45a5b1d76627adc58650769847d2c6b183bbec2c4bdac992",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/FarmersDelight-26.3-3.6.28+refabricated.jar",
+      "url": "https://cdn.modrinth.com/data/7vxePowz/versions/Zdr0cHIz/FarmersDelight-26.3-3.6.28%2Brefabricated.jar",
+      "size": 3486887,
+      "sha256": "236b3d0068b9bf9a5272b41d3aa8f80042a9ef86a4698c7dc6dd1e2c5dcf1823",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/fastquit-3.1.5+mc26.2.jar",
+      "url": "https://cdn.modrinth.com/data/x1hIzbuY/versions/ZZ5dfboC/fastquit-3.1.5%2Bmc26.2.jar",
+      "size": 63310,
+      "sha256": "f18490dfd6c52f9abf4cbf06e0228269425acb42a8b75dd29cd26c574aac47a4",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/ferritecore-9.0.0-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/d5ddUdiB/ferritecore-9.0.0-fabric.jar",
+      "size": 72677,
+      "sha256": "213966c72ed967acc7392beb28a866fba301ff56b9976c2e7801c2db7de6bf22",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/firstperson-fabric-2.7.3-mc26.3.jar",
+      "url": "https://cdn.modrinth.com/data/H5XMjpHi/versions/Z05WZTy2/firstperson-fabric-2.7.3-mc26.3.jar",
+      "size": 1526741,
+      "sha256": "c6ee8b85b7d99b5c311b00255898f550bb37a9f274df0e335657ffc035b28361",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/fish_of_thieves-mc26.3-v26.3.0.1-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/BzOTnuqM/versions/EtlFr8f9/fish_of_thieves-mc26.3-v26.3.0.1-fabric.jar",
+      "size": 2018395,
+      "sha256": "119483bf168869d6eda974019f270dde03987ce37ad834ae9fd6d26f3fb8ae6c",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/fishing_crates+26.3-1.3.1.jar",
+      "url": "https://cdn.modrinth.com/data/DxV6ppoc/versions/SJADzDUI/fishing_crates%2B26.3-1.3.1.jar",
+      "size": 955213,
+      "sha256": "ddb67334d4d6c7c9fbd15285071ac4a8919a988c2fa392fe78283710b9d2ab8a",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/ForgeConfigAPIPort-v26.3.1-mc26.3.x-Fabric.jar",
+      "url": "https://cdn.modrinth.com/data/ohNO6lps/versions/JpKvrr9J/ForgeConfigAPIPort-v26.3.1-mc26.3.x-Fabric.jar",
+      "size": 609574,
+      "sha256": "95cc2bd7a943f910a54baf2f65acde301dcfb3d8aeff2c989c04c416d5a4a1cd",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/holylois-auth-ui-1.2.0+26.3.jar",
+      "url": "https://github.com/holylois/HLMC-Reborn/releases/download/pack-v2.2.0/holylois-auth-ui-1.2.0+26.3.jar",
+      "size": 71875,
+      "sha256": "ad1019e1a5b7b4d7680241c7c9c6127a99708581724bd00b1951eb001f306798",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/holylois-extras-1.9.0+26.3.jar",
+      "url": "https://github.com/holylois/HLMC-Reborn/releases/download/pack-v2.2.0/holylois-extras-1.9.0+26.3.jar",
+      "size": 1322393,
+      "sha256": "270cfc0a844f8eeb226a20da31e42f967d77ffbc3881d8759f5870ee60d472a8",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/Iceberg-26.3-fabric-1.4.3.1.jar",
+      "url": "https://cdn.modrinth.com/data/5faXoLqX/versions/zhVGUJyW/Iceberg-26.3-fabric-1.4.3.1.jar",
+      "size": 361211,
+      "sha256": "9d725cc2790c072619bf58846089f33615292af914bcd7b195cda4c5ae07387e",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/yet_another_config_lib_v3-3.9.7+26.3-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/s9SjoFu1/yet_another_config_lib_v3-3.9.7%2B26.3-fabric.jar",
+      "size": 1125377,
+      "sha256": "c52d41d444522d9abba994cd4c4ee2e71a065d7c31010f92a9959b80ccb4b0f5",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/ImmediatelyFast-Fabric-1.17.1+26.3.jar",
+      "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/3MP9UR23/ImmediatelyFast-Fabric-1.17.1%2B26.3.jar",
+      "size": 99586,
+      "sha256": "4b346661cd0811d98a6df8c9faeb8fafd9326ab88248430e8bec845ef1ff6dca",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/InventoryProfilesNext-fabric-26.3-2.3.8.jar",
+      "url": "https://cdn.modrinth.com/data/O7RBXm3n/versions/y8vT21Sb/InventoryProfilesNext-fabric-26.3-2.3.8.jar",
+      "size": 1485260,
+      "sha256": "d7e4a0a21427db27d723a48c66af9693cb7f9eddbdcec9a8d32a6bd3dab946b3",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/yosbr-0.1.2.jar",
+      "url": "https://cdn.modrinth.com/data/WwbubTsV/versions/KMOzdYko/yosbr-0.1.2.jar",
+      "size": 17373,
+      "sha256": "db4c744fd71f5617639cb0fdff72378b08d2852004f4045c62090de1bf53afcb",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/iris-fabric-1.11.7+mc26.3.jar",
+      "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/vTN4NRGW/iris-fabric-1.11.7%2Bmc26.3.jar",
+      "size": 2850938,
+      "sha256": "83ab4d3013dd56ac05ae503a2f596968911001c4ef3d82c59c5c79e64c34dd98",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/ItemPhysicLite_FABRIC_v1.6.13_mc26.3.jar",
+      "url": "https://cdn.modrinth.com/data/OuyCgP8t/versions/1olTsx7b/ItemPhysicLite_FABRIC_v1.6.13_mc26.3.jar",
+      "size": 28095,
+      "sha256": "7efaf610700cbc79812f771a5c7f3d7109b582e1e7e24e856f1ad19a23d9bd6c",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/Jade-mc26.3-Fabric-26.3.5.jar",
+      "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/71CTWqdE/Jade-mc26.3-Fabric-26.3.5.jar",
+      "size": 1092685,
+      "sha256": "4899d6c60afa2af859b3a7e0824d0ef6b404f26458f831e3d877faa36be9af1c",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/ji-afk-cinematic-26.3-2.3.2.jar",
+      "url": "https://cdn.modrinth.com/data/NYveE6yC/versions/7BvkctiX/ji-afk-cinematic-26.3-2.3.2.jar",
+      "size": 296788,
+      "sha256": "766b0c93e6851e6eb1d5012c6343649d91b0cb5a1f0d5f25458266ab62c349a8",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/konfig-fabric-0.10.2+26.3.jar",
+      "url": "https://cdn.modrinth.com/data/pp7kIrlM/versions/paD1v6Rg/konfig-fabric-0.10.2%2B26.3.jar",
+      "size": 1469290,
+      "sha256": "ef720ca5dd06ba89011b66e552c34ea3e3a85594fed3c787aaffa5422b06885a",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/lambdynamiclights-4.13.0+26.3.jar",
+      "url": "https://cdn.modrinth.com/data/yBW8D80W/versions/rylKnJ4M/lambdynamiclights-4.13.0%2B26.3.jar",
+      "size": 1345715,
+      "sha256": "b7550288423affed86370acd80d064876d7e256f5489461b7ff7941627552ab2",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/LegendaryTooltips-26.3-fabric-1.6.3.jar",
+      "url": "https://cdn.modrinth.com/data/atHH8NyV/versions/Yqi0k5XH/LegendaryTooltips-26.3-fabric-1.6.3.jar",
+      "size": 67549,
+      "sha256": "cf27a8a04fe7ae120f4fde750c563c399ae55131b4d86090e98b19f5ed9ad04f",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/libIPN-fabric-26.3-6.9.0.jar",
+      "url": "https://cdn.modrinth.com/data/onSQdWhM/versions/aKBFonyQ/libIPN-fabric-26.3-6.9.0.jar",
+      "size": 640902,
+      "sha256": "da8cee972731b25921897c55239793ac27729a57438bcf31a32a2e23036c3da0",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/liteminer-fabric-4.5.2+26.3.jar",
+      "url": "https://cdn.modrinth.com/data/VTnHoofC/versions/Ew2JEUj5/liteminer-fabric-4.5.2%2B26.3.jar",
+      "size": 185575,
+      "sha256": "266108509d517f1b19507a96240d99c40e58557a61f63f8ea8b7b85e8265815b",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/lithium-fabric-0.26.2+mc26.3.jar",
+      "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/xS0Q8LSi/lithium-fabric-0.26.2%2Bmc26.3.jar",
+      "size": 914543,
+      "sha256": "0be5b17ef9f6e9244cd07b24b227553a73aec0cf93158cf28099f3094c167f1b",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/mcw-furniture-3.4.2-mc26.3fabric.jar",
+      "url": "https://cdn.modrinth.com/data/dtWC90iB/versions/8Z6HSCVW/mcw-furniture-3.4.2-mc26.3fabric.jar",
+      "size": 2351343,
+      "sha256": "cf5cd30cb19976260803427b6ff47a8dfbf770bab2fd15863bdf29a3fc1a36af",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/mcw-holidays-1.1.3-mc26.3fabric.jar",
+      "url": "https://cdn.modrinth.com/data/rH20L2Lp/versions/s54o5rUj/mcw-holidays-1.1.3-mc26.3fabric.jar",
+      "size": 1025154,
+      "sha256": "e472f5acf50d9ffae340f22cb41303d261344b68cf423a7d2fe43d75e06bc33d",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/modernfix-5.27.20-build.2.jar",
+      "url": "https://cdn.modrinth.com/data/TjSm1wrD/versions/pa9cAfYg/modernfix-5.27.20-build.2.jar",
+      "size": 1168784,
+      "sha256": "f340fff04132ae9b60eae494d2de4cd177d436da8c0e525d6bd8f5b15ed141b5",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/modmenu-21.0.0.jar",
+      "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/kyy7dbrZ/modmenu-21.0.0.jar",
+      "size": 856779,
+      "sha256": "837812c6c98d66141db7b5dcae668f27fb78d557e8f4c0c89912985fc26a5e6f",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/moreculling-fabric-26.3-1.9.0.jar",
+      "url": "https://cdn.modrinth.com/data/51shyZVL/versions/t7vAlfgO/moreculling-fabric-26.3-1.9.0.jar",
+      "size": 294320,
+      "sha256": "4739cf1bba326d538247b565a0200f926b2c56bf0e1106495335eec4d8528b0c",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/MouseTweaks-fabric-mc26.3-2.31.jar",
+      "url": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/LeMuMhLv/MouseTweaks-fabric-mc26.3-2.31.jar",
+      "size": 74569,
+      "sha256": "7fa35df568c870c45fd144dc9a54139459ded823615dda32bc09d9025831e655",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/nemos_enchantments-26.3-1.13.1.jar",
+      "url": "https://cdn.modrinth.com/data/DxSJUAv8/versions/IzlIOBJn/nemos_enchantments-26.3-1.13.1.jar",
+      "size": 120378,
+      "sha256": "8af8ad20d6d0f8f8ed0c7788031ffd8bb755f8db07d5b06a5d1f7982a2ece7e2",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/notenoughanimations-fabric-1.12.6-mc26.3.jar",
+      "url": "https://cdn.modrinth.com/data/MPCX6s5C/versions/EhSk2OTD/notenoughanimations-fabric-1.12.6-mc26.3.jar",
+      "size": 1863579,
+      "sha256": "81539e3bb8d222ae3ed3046677ffe466dd6898ec2b75b78f8eb26cb1a43be0c8",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/open-parties-and-claims-fabric-26.3-0.33.0.jar",
+      "url": "https://cdn.modrinth.com/data/gF3BGWvG/versions/KBCCg0os/open-parties-and-claims-fabric-26.3-0.33.0.jar",
+      "size": 1968929,
+      "sha256": "809a1f378397d7a6986597f1fb278b8b069bb7588722ea5204b0a222076ad6a8",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/PresenceFootsteps-1.14.0+26.3.jar",
+      "url": "https://cdn.modrinth.com/data/rcTfTZr3/versions/UUNiN7Tm/PresenceFootsteps-1.14.0%2B26.3.jar",
+      "size": 5760504,
+      "sha256": "eefbce08d3da5b6fcf7b47fe336877298f9f4f98587d351375c7852e56658873",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/PrickleMC-fabric-MC26.3-26.3.0.2.jar",
+      "url": "https://cdn.modrinth.com/data/aaRl8GiW/versions/aPdekuq6/PrickleMC-fabric-MC26.3-26.3.0.2.jar",
+      "size": 85386,
+      "sha256": "87e1559cdb66684784e25eb08e096f6918e81f6b3c473588a491295ea8bf9682",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/Prism-26.3-fabric-1.1.3.jar",
+      "url": "https://cdn.modrinth.com/data/1OE8wbN0/versions/ETN2U7Rc/Prism-26.3-fabric-1.1.3.jar",
+      "size": 60462,
+      "sha256": "2abadba0325de2e50d428f6275d7c21a67c6b4a3fa3020f06c127f0523e0dbb5",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/puzzleslib-v26.3.15-mc26.3.x+fabric.jar",
+      "url": "https://cdn.modrinth.com/data/QAGBst4M/versions/68hLXNWE/puzzleslib-v26.3.15-mc26.3.x%2Bfabric.jar",
+      "size": 1093312,
+      "sha256": "dc79d1970ebcf3ab017b4519656bf3200066b93e821ca4f591cff5e07c9202c1",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/resourcepackoverrides-v26.3.0-mc26.3.x+fabric.jar",
+      "url": "https://cdn.modrinth.com/data/YsFycamt/versions/SpIS4iHy/resourcepackoverrides-v26.3.0-mc26.3.x%2Bfabric.jar",
+      "size": 57703,
+      "sha256": "b87dc2a73e5c7dd6cd91355a52b137f0ce260adc8f5ab4ba25cf4b002fe6a7c0",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/RoughlyEnoughItems-26.3.824.jar",
+      "url": "https://cdn.modrinth.com/data/nfn13YXA/versions/rKsAE6bX/RoughlyEnoughItems-26.3.824.jar",
+      "size": 2421605,
+      "sha256": "18e03267249f61b7cc1418be3824ae5da4a12d9e713fc989481b6a87efafee12",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/rrls-5.2.8+mc.26.3.jar",
+      "url": "https://cdn.modrinth.com/data/ZP7xHXtw/versions/CAVJGGfj/rrls-5.2.8%2Bmc.26.3.jar",
+      "size": 117764,
+      "sha256": "ab0fda8a8421da7dce8921da30d4dd634a9863b25d99fde5488270e57b95d572",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/runeforged-fabric-26.3-0.2.4.jar",
+      "url": "https://cdn.modrinth.com/data/Co8e7VJI/versions/r4nr7lFy/runeforged-fabric-26.3-0.2.4.jar",
+      "size": 1769157,
+      "sha256": "93ca541e373e591d70e2dace90a1ce4944f36e71ce5b8eaeb826bf01a999eca5",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/Searchables-fabric-26.3-1.0.3.jar",
+      "url": "https://cdn.modrinth.com/data/fuuu3xnx/versions/wV79bLRS/Searchables-fabric-26.3-1.0.3.jar",
+      "size": 79857,
+      "sha256": "63747116b8903a6ea877c89fc5930c8e366a2abeabc376dc8c00e1b64b05c6b0",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/shulkerboxtooltip-fabric-5.4.2+26.3.jar",
+      "url": "https://cdn.modrinth.com/data/2M01OLQq/versions/Cj9VEeGt/shulkerboxtooltip-fabric-5.4.2%2B26.3.jar",
+      "size": 422719,
+      "sha256": "5bf3c3a59315480122a910ed21ca77f59f42a85d4d31e75c3a4c70e711034601",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/skinlayers3d-fabric-1.11.4-mc26.3.jar",
+      "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/gjM2TO0L/skinlayers3d-fabric-1.11.4-mc26.3.jar",
+      "size": 1892299,
+      "sha256": "82450ed109221b571f60f6115c31a384f9cfb072deb5135b11c16febce672387",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/sodium-fabric-0.9.2+mc26.3.jar",
+      "url": "https://cdn.modrinth.com/data/AANobbMI/versions/bAZQdGpg/sodium-fabric-0.9.2%2Bmc26.3.jar",
+      "size": 1908068,
+      "sha256": "87a5bb39f7e6e41106e77f122f82fc93f9d3bc0b6ebcb746b314172a446a287a",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/sound-physics-remastered-fabric-1.5.1+26.3.jar",
+      "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/9loJgQlO/sound-physics-remastered-fabric-1.5.1%2B26.3.jar",
+      "size": 201641,
+      "sha256": "a27bb5e02315b5c9dafefd2763ca1a427b8de4f66c5b500678e368f3668324ae",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/spark-1.10.187-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/l6YH9Als/versions/e3hsPc1o/spark-1.10.187-fabric.jar",
+      "size": 3838499,
+      "sha256": "3fc00663caa542b1e78333730609b4eb2568326628e3666a3938ad58cbc9acc6",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/status-effect-bars-1.0.12.jar",
+      "url": "https://cdn.modrinth.com/data/x02cBj9Y/versions/aAXJqboy/status-effect-bars-1.0.12.jar",
+      "size": 44942,
+      "sha256": "8cb64d13fb73ae1dff415734b980bca0f858311ffa010c8a21522113a9dddee5",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/visualworkbench-v26.3.0-mc26.3.x+fabric.jar",
+      "url": "https://cdn.modrinth.com/data/kfqD1JRw/versions/rcsB2H1O/visualworkbench-v26.3.0-mc26.3.x%2Bfabric.jar",
+      "size": 64535,
+      "sha256": "4fb89de55a51567c2bae98041bbdfb1f746eb9c0fa3a590ddd186ede94cf1de1",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/voicechat-fabric-2.6.24+26.3.jar",
+      "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/OLnMVWXy/voicechat-fabric-2.6.24%2B26.3.jar",
+      "size": 5612855,
+      "sha256": "97074fa1d094a22f17d5ac11282176965a45137950b66627d3813618810c3d00",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/xaerominimap-fabric-26.3-26.6.0.jar",
+      "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/B2aG1aya/xaerominimap-fabric-26.3-26.6.0.jar",
+      "size": 2230141,
+      "sha256": "0cccafa29181e704bfc888c7063a19b29c82eb9883ec1a7d8f02c5ed8f931a3d",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/xaeroworldmap-fabric-26.3-1.47.0.jar",
+      "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/nz9xjzWi/xaeroworldmap-fabric-26.3-1.47.0.jar",
+      "size": 1485579,
+      "sha256": "2cd3cedde12121958bb3fc500b8cca3fecf6b9517287f74f00ab961531a546d8",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/zoomify-2.17.0+mc26.3-universal.jar",
+      "url": "https://cdn.modrinth.com/data/w7ThoJFB/versions/RUBpNu00/zoomify-2.17.0%2Bmc26.3-universal.jar",
+      "size": 579146,
+      "sha256": "134edcc2992d2f6c3793746101dec1aba3ef02f046024fd280afb09094593027",
+      "policy": "managed"
+    },
+    {
+      "path": "resourcepacks/EatingAnimation-1.0.1.zip",
+      "url": "https://cdn.modrinth.com/data/o962rBDR/versions/mOXIOI4W/Eating%20Animation%5B1.0.1%5D.zip",
+      "size": 168994,
+      "sha256": "3aae79298db75956530eb47950c26facecddd2142a7bd769f472224b4b5cf2c7",
+      "policy": "managed"
+    },
+    {
+      "path": "resourcepacks/EatingAnimation-FarmersDelight-1.20-26.x.zip",
+      "url": "https://cdn.modrinth.com/data/qIicOWvm/versions/xLlO5p7G/EatAnimation%20Farmer%27s%20Delight%27s%20Compat%201.20-26.x.zip",
+      "size": 551726,
+      "sha256": "4e6c99aded78479deee33dd73ed46a2849c44ae6d1f0e23d3e45929c93ff0edb",
+      "policy": "managed"
+    },
+    {
+      "path": "resourcepacks/FA+Objects-v2.1.2.zip",
+      "url": "https://cdn.modrinth.com/data/23O9JVMV/versions/AIGgXNdl/FA%2BObjects-v2.1.2.zip",
+      "size": 142277,
+      "sha256": "8e4cfc5c2a15c6066f8bd17a83bea0714d3ef3cd214c1300bea83a5e8cc1f9d2",
+      "policy": "managed"
+    },
+    {
+      "path": "resourcepacks/FA+Player-v1.1.zip",
+      "url": "https://cdn.modrinth.com/data/TAIMVZCL/versions/Wj7NeGjP/FA%2BPlayer-v1.1.zip",
+      "size": 110203,
+      "sha256": "9ee3ae5b2fe5cd980e4041429dc66d88243f5f2420e2814e5361c746ad937f33",
+      "policy": "managed"
+    },
+    {
+      "path": "resourcepacks/FreshAnimations_v1.10.5.zip",
+      "url": "https://cdn.modrinth.com/data/50dA9Sha/versions/KRebM55x/FreshAnimations_v1.11_26.1%2B.zip",
+      "size": 777123,
+      "sha256": "e73f5fab0792a6276c394ad327f7dc1113b14e01ecd5e3b8bf52a4a4b02101be",
+      "policy": "managed"
+    },
+    {
+      "path": "resourcepacks/HolyLois-FishEating.zip",
+      "url": "https://github.com/holylois/HLMC-Reborn/releases/download/pack-v2.2.0/HolyLois-FishEating-220.zip",
+      "size": 6670594,
+      "sha256": "a991279271e6bd40878f58050fd785781a3202b42c8ead1ac690f4731a5b23de",
+      "policy": "managed"
+    },
+    {
+      "path": "resourcepacks/JustExpressions_v1.2.1.zip",
+      "url": "https://cdn.modrinth.com/data/vPaHlT2U/versions/ZNXAMRW4/JustExpressions_v1.2.1.zip",
+      "size": 262755,
+      "sha256": "33483ae3e6149aaa353c0d472afc7c8fdc3232c0e714666e246b9efb7a43aac5",
+      "policy": "managed"
+    },
+    {
+      "path": "shaderpacks/Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip",
+      "url": "https://cdn.modrinth.com/data/ZvMtQlho/versions/kC2Y8q1P/Bliss_v2.1.2_%28Chocapic13_Shaders_edit%29.zip",
+      "size": 1791406,
+      "sha256": "f41db92acc585fe9ffe0cc124d6ecaea27cef9ded91129ebc2a8e60226947b2c",
+      "policy": "managed"
+    },
+    {
+      "path": "shaderpacks/BSL_v10.1.8.zip",
+      "url": "https://cdn.modrinth.com/data/Q1vvjJYV/versions/Y68yiql9/BSL_v10.1.8.zip",
+      "size": 1134153,
+      "sha256": "36b0a50ff7918bf10e9422c401d93779f9d0088a26acea975b435243f96930b5",
+      "policy": "managed"
+    },
+    {
+      "path": "shaderpacks/ComplementaryReimagined_r5.9.3.zip",
+      "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/Bqen1mJX/ComplementaryReimagined_r5.9.3.zip",
+      "size": 553397,
+      "sha256": "fed6c879e732cf7fc7bc6570ebb1def43235aa7e96f62859fbdbdbfa0b484b38",
+      "policy": "managed"
+    },
+    {
+      "path": "shaderpacks/ComplementaryUnbound_r5.9.3.zip",
+      "url": "https://cdn.modrinth.com/data/R6NEzAwj/versions/B1kyfoUZ/ComplementaryUnbound_r5.9.3.zip",
+      "size": 553400,
+      "sha256": "98ac741dee294d2a3c82d153349148c3bb7fb688c30eb3b49c3b9ac37e968c5a",
+      "policy": "managed"
+    },
+    {
+      "path": "shaderpacks/MakeUp-UltraFast-9.5g.zip",
+      "url": "https://cdn.modrinth.com/data/izsIPI7a/versions/pgb0JjoN/MakeUp-UltraFast-9.5g.zip",
+      "size": 405096,
+      "sha256": "0036da17e0c7158e1c669593e6322d53fce3f5a42fb5124b935e9e21a5719db8",
+      "policy": "managed"
+    },
+    {
+      "path": "shaderpacks/Mellow v3.4.1a.zip",
+      "url": "https://cdn.modrinth.com/data/BUxf36AP/versions/jIbGxrnZ/Mellow%20v3.4.1a.zip",
+      "size": 1804545,
+      "sha256": "0f41c30e04e7d482c691c51c5b40d0fd51cebfa5dcf6cb4e8c02b8e1fbe807ad",
+      "policy": "managed"
+    },
+    {
+      "path": "shaderpacks/Sildur's Vibrant Shaders v2.02 Extreme.zip",
+      "url": "https://cdn.modrinth.com/data/z8EjLYqN/versions/J4RlzpKF/Sildur%27s%20Vibrant%20Shaders%20v2.02%20Extreme.zip",
+      "size": 251371,
+      "sha256": "824504bc937f9570277c0a809f5059ae4a5fe70c413cf4459b6ccff4dfed7ebe",
+      "policy": "managed"
+    }
+  ],
+  "loaderFiles": [
+    {
+      "path": "libraries/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar",
+      "url": "https://maven.fabricmc.net/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar",
+      "size": 126151,
+      "sha256": "ed825d10ab1399c8c0cb669e688cf0c8c82629b4c8399b58352b68e92ca10fcb",
+      "policy": "managed"
+    },
+    {
+      "path": "libraries/org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar",
+      "url": "https://maven.fabricmc.net/org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar",
+      "size": 35140,
+      "sha256": "dede75a21306b65974ecd8f87114ff6970f09fb794157a4ca09ab25c888c2bfc",
+      "policy": "managed"
+    },
+    {
+      "path": "libraries/org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar",
+      "url": "https://maven.fabricmc.net/org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar",
+      "size": 74840,
+      "sha256": "6d0abefb7cbf972ea16edb37ec14835372505063a45f976ab7ea889ed9497895",
+      "policy": "managed"
+    },
+    {
+      "path": "libraries/org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar",
+      "url": "https://maven.fabricmc.net/org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar",
+      "size": 51958,
+      "sha256": "3dfb0d5b6a106cd40b5b250e39935fbf2f927f4477546a5369a3ac609cf0506b",
+      "policy": "managed"
+    },
+    {
+      "path": "libraries/org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar",
+      "url": "https://maven.fabricmc.net/org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar",
+      "size": 95628,
+      "sha256": "1bb99d091fba2597dc6d51193e9bbcf0d8447e7ed96bd8f0198b18152f09655c",
+      "policy": "managed"
+    },
+    {
+      "path": "libraries/net/fabricmc/sponge-mixin/0.17.4+mixin.0.8.7/sponge-mixin-0.17.4+mixin.0.8.7.jar",
+      "url": "https://maven.fabricmc.net/net/fabricmc/sponge-mixin/0.17.4+mixin.0.8.7/sponge-mixin-0.17.4+mixin.0.8.7.jar",
+      "size": 1539080,
+      "sha256": "1f0ae44db7295f8626f33b1dc0ad7f043d8954a8d6847247875fcc5dfcecc934",
+      "policy": "managed"
+    },
+    {
+      "path": "libraries/net/fabricmc/fabric-loader/0.19.5/fabric-loader-0.19.5.jar",
+      "url": "https://maven.fabricmc.net/net/fabricmc/fabric-loader/0.19.5/fabric-loader-0.19.5.jar",
+      "size": 1984980,
+      "sha256": "93044e4dd46de5d8136701292f05e868da096d2c9fddb4793e4fdbcc63efc695",
+      "policy": "managed"
+    }
+  ],
+  "defaults": {
+    "path": "defaults.zip",
+    "url": "https://github.com/holylois/HLMC-Reborn/releases/download/pack-v2.2.0/defaults.zip",
+    "size": 54085,
+    "sha256": "b9655a20dde6c7cbb68666bd06c3fe4747004f4df7d7144a82e3017d4e4f6b40",
+    "policy": "seed"
+  },
+  "history": [
+    {
+      "version": "2.2.0",
+      "date": "2026-10-19",
+      "summary": "Catch the fish you see, one set of rarity colours for every item and a new /played command.",
+      "added": [
+        "A bite catches the fish swimming right at your bobber: you land that exact fish, with its size and rarity.",
+        "/played shows your total, active and AFK time, plus time spent fishing and listening to boomboxes.",
+        "Gear on dungeon shelves sometimes comes out as a Runeforged piece.",
+        "The Bell-Keeper's Hook relic gives +1 luck while held, so rarer fish bite more often.",
+        "Every trophy fish now helps while held in either hand: Pondie adds health, Plentifin luck for better catches, Devilfish shortens burning, Stormfish softens falls, and a Pufferfish hurts whoever hits you."
+      ],
+      "updated": [
+        "Every item uses the same rarity colours as fish: Uncommon green, Rare blue, Epic purple, Legendary gold with a shine, Mythic red. Enchanted gear moves up one tier, and Runeforged gear, stones and gems use the same tiers. Alien-Cursed gear and Cursed elites are Mythic, other Cursed gear has its own violet tier, and elite name tags use the same colours. Charged gem weapons are Rare, and a Sealed stone is as rare as the affix sealed in it.",
+        "Legendary, Mythic and Cursed tooltips get gold, red and violet frames, other tooltips keep the plain look, and item names sit centred without the item picture. Epic and better items sparkle on the ground, and pickup cards chime brighter for higher tiers.",
+        "Trophy fish only glint when Mythic or Shiny, and heavy fish look clearly bigger the more they weigh.",
+        "The Journal shows mobs with their Fresh Animations look and idle motion on a bigger preview.",
+        "The Holy Lootbox has a new gold block look.",
+        "3D Skin Layers 1.11.4 fixes skin textures piling up in memory.",
+        "Fresh Animations 1.11 gives polar bears and pandas full animations, and baby mobs get their own look.",
+        "Crickets chirp near rivers again, and grass sounds better match the ground you walk on.",
+        "Distant Horizons now draws 64 chunks far at medium detail instead of 128, so laptops run smoother, and it no longer updates itself. If you changed these settings yourself, they stay.",
+        "Achievements and the server login screen are in Russian and Latvian too.",
+        "New installs start without update and donation pop-ups from mods, and pressing R while playing no longer reloads shaders."
+      ],
+      "fixed": [
+        "Mining no longer shows a \"Run /amber doctor\" hint that players cannot use."
+      ],
+      "removed": []
+    },
+    {
+      "version": "2.1.0",
+      "date": "2026-10-18",
+      "summary": "The loud patch: colossal fish, a friendlier claims menu, fair prices and a faster launcher.",
+      "added": [
+        "Land claims menu overhaul: a search bar, option categories, tooltips that explain every setting and a quick sub-claim menu.",
+        "Colossal Mythic fish: a tiny share of Mythics weigh 100 to 255 kg. Good luck landing one.",
+        "Launcher: choose how much memory Minecraft gets in Settings, and a free disk space check before every download."
+      ],
+      "updated": [
+        "Heavier trophy fish now look bigger all the way up, in your hands, on the ground and in item frames.",
+        "New installs: K opens the Journal and F7 turns shaders on or off. Your existing keys stay as you set them.",
+        "Selling: enchanted books and gear now count every enchantment they carry, at new lower enchantment prices. Tools, weapons and armor sell for half as much.",
+        "Land of a player who has not played for 30 days goes back to wilderness.",
+        "Free-play names: a bought Minecraft account's name can still be used, but that free-play account is moved to backup when the real owner joins. The launcher asks first.",
+        "Launcher: pack files download several at a time, so installs and updates finish faster.",
+        "Vein mining no longer breaks blocks in spawn protection or past the world border, and the block that breaks your tool now drops its items."
+      ],
+      "fixed": [
+        "Right-clicking with the vein mining key no longer strips or tills blocks your tool cannot change.",
+        "Launcher: a slow connection no longer shows Cancelled, and an unexpected error shows a message instead of closing the app."
+      ],
+      "removed": []
+    },
+    {
+      "version": "2.0.4",
+      "date": "2026-10-17",
+      "summary": "Pick a name with confidence: the launcher now checks it while you type.",
+      "added": [
+        "Free play name check: green means the name is free and stays yours on Holy Lois once you join, orange means it is a bought Minecraft account's name, red means someone already plays with it."
+      ],
+      "updated": [
+        "Smoother chat animation update with new translations.",
+        "Crash and start help in the launcher now point to Pastor on Discord."
+      ],
+      "removed": []
+    },
+    {
+      "version": "2.0.0",
+      "date": "2026-10-12",
+      "summary": "Holy Lois 2.0: your adventure journal, trophy fishing and more dungeons to explore.",
+      "added": [
+        "My journal records your strongest confirmed creature defeats. Living creatures, including Witches, have rotating previews with Pause and saved gear. Named elite traits stay in the details, with a matching persistent aura around the preview. New world firsts preserve the original defeat. Creature icons use familiar drops; details scroll only when needed.",
+        "Open /journal for your fish collection, visited places and lifetime creature defeats. Search entries and add a personal waypoint or open their recorded location on the map.",
+        "World firsts has its own Journal tab: first discoveries, bosses, elites and the first defeat of each hostile creature type. Passive kills stay in your personal history.",
+        "Fish collections keep separate Heaviest and Rarest catches, with their own model, date and map location. Rarity and Shiny break record ties. Earlier counts and weight records stay intact; missing historical appearances and locations are never invented.",
+        "Earn A Myth on the Line, A Shining Legend and A Shining Myth for your first real Mythic, Shiny Legendary and Shiny Mythic catches. Gifts and command-generated items do not award these milestones. The existing Legendary achievement stays unchanged.",
+        "A quiet Journal notice marks your first fish species, creature type or notable place. Nearby updates combine; repeated catches and defeats stay quiet. Use /journalalerts on or off to choose.",
+        "Notable pickups get a short item card. Use /itemcards on or off to choose whether to show them.",
+        "Easy Anvils and Easy Magic keep items in their blocks and improve repairs and enchanting. Enchantment re-rolls have a cost.",
+        "More mineshafts, ruins, towers, towns and other structures await in newly generated land. Their treasure chests can hold legends and Runeforged loot.",
+        "Smelting is a new pickaxe enchantment, available from enchanting tables and librarian books. Mined iron, copper and gold become ingots, and ancient debris becomes netherite scrap. Fortune stays useful; Silk Touch is incompatible."
+      ],
+      "removed": [],
+      "updated": [
+        "Journal models keep a stable idle pose, spiders fit their leg span, and Witches no longer use their recorded potion. Fish entries preview the heaviest catch in a swimming pose; new catches save Fish of Thieves variants without inventing old appearances.",
+        "Fish and fillets have a thin rarity outline around their inventory picture. Legendary stays gold with a white shine; Mythic keeps its moving colour gradient.",
+        "Fish tooltips omit colour swatches and variant labels. Fish of Thieves fish shrink bite by bite while eaten, and large meals start their eating feedback promptly.",
+        "Fish tooltips separate eaten effects from held bonuses, with catcher/date last. Matching Uncommon pickups merge into older stacks. Treasure maps have a readable name and numbered inscription. New world-first kills preserve their first defeated level.",
+        "Vanilla trophy fish also have useful held bonuses: Cod armor scales with rarity and weight, starting at 10 for Mythic; Salmon movement speed and Tropical Fish swimming. Cooked whole fish retain stronger eaten effects but have half the raw held bonus. Placed boombox notes are half as large; handheld notes are 1.5 times their previously reduced size.",
+        "Wooden, Iron and Golden Crates share the fish rarity palette as Uncommon, Rare and Legendary. Their cards show the name once; loot contents are unchanged.",
+        "Cooked trophy fish give stronger, longer effects; fillets can be eaten even when you are full. Rarer trophy fish take longer to eat.",
+        "Swimming and shoal fish keep their rarity and Fish of Thieves variant when caught. Common and Uncommon stack without weight; Uncommon has short effects and a green outline. Rare and above keep trophy weights. Bigger fish swim in wider circles, natural shoals include vanilla fish, and catches fly from the hook toward you before pickup.",
+        "Explorer maps use the proper holding pose and first-person map view. Held boomboxes sway more gently.",
+        "Held boombox music notes are smaller. Disabled Holy Lois buttons keep the ordinary cursor, and selected Journal tabs are easier to read.",
+        "Empty Journal categories explain how to start a collection. Clipped names have tooltips, and entry dates say what happened.",
+        "World-first discovery names are plain yellow, with a star in the description and a personal firsts filter. Creature icons use familiar drops; long fish details scroll. Refreshing keeps the previous list visible.",
+        "REI's favorite button and left panel are hidden by default without deleting saved favorites. Crate tooltips explain how to place and break them for loot.",
+        "Use /cinematic on or off and /cinematic fishing on or off to control the idle and fishing cameras.",
+        "Shader names are shorter and sorted from light to heavy. Required animation packs stay enabled while your own resource packs remain available.",
+        "The website has a cleaner background, and daily-coins help now explains that coins arrive when you join.",
+        "Updated stable libraries, including Puzzles Lib and Polymer. Your existing keybinds and settings stay yours.",
+        "Placing a one-item fish back into its slot no longer leaves it stuck on your cursor after a quick double-click.",
+        "Login and registration forms hide the game HUD until the transition finishes.",
+        "The Journal no longer gets stuck after a resize or quick filter change. If the server does not respond, Retry lets you try again.",
+        "Delayed Journal replies no longer reopen a closed menu or replace newer results.",
+        "Fish and item cards remain visible over the cinematic camera; /cinematiccards on|off is your choice. Journal notices wait until visible, then show quiet outlined text near chat. Use /journalalerts motion off to stop their pop and Journal text shine.",
+        "Uploaded song links must contain real MP3 or WAV audio. BlueMap's updated renderer fixes lost low-resolution tile writes."
+      ]
+    },
+    {
+      "version": "1.9.4",
+      "date": "2026-10-11",
+      "summary": "A fishing cinematic with real camera work, and boombox music without anything playing over it.",
+      "added": [],
+      "removed": [],
+      "updated": [
+        "Minecraft's background music pauses while boombox or music disc music reaches you, like it does for a jukebox.",
+        "While fishing, the cinematic no longer repeats one shot on a loop: every shot is a new angle on you and your bobber until a fish bites, then it stays on the catch until you reel it in or it gets away, and changes angle 3 seconds after you reel in.",
+        "The cinematic no longer starts its own soundtrack over a playing boombox or music disc, so that music plays clearly in your ears."
+      ]
+    },
+    {
+      "version": "1.9.3",
+      "date": "2026-10-10",
+      "summary": "The carried boombox swings the right way and its notes come out of the speakers.",
+      "added": [],
+      "removed": [],
+      "updated": [
+        "Notes from a carried boombox now pop out of its speakers, low at your hand, instead of floating up by your hip.",
+        "A carried boombox swings out from your body and back in, like a real weight on a handle, instead of forward and out."
+      ]
+    },
+    {
+      "version": "1.9.2",
+      "date": "2026-10-10",
+      "summary": "Boombox music now plays in your ears during the cinematic camera.",
+      "added": [],
+      "removed": [],
+      "updated": [
+        "With a boombox or music disc playing nearby, stand still for a minute: the cinematic camera fades in and the music moves into your ears, then back to the speaker when you move. Just standing close no longer does it."
+      ]
+    },
+    {
+      "version": "1.9.1",
+      "date": "2026-10-10",
+      "summary": "Boombox music right in your ears, your death loot back in its slots and a smarter cinematic camera.",
+      "added": [
+        "Stand next to a playing boombox or music disc and the music moves right into your ears, then fades back to normal as you walk away.",
+        "Pick your own death loot back up and every stack goes into the slot it came from, armor and off-hand too, as long as that slot is still free.",
+        "The boombox in your own hand now pulses with the music and only sways side to side. Notes hop out sideways, bigger when the music is louder, and stay out of your first-person view.",
+        "The cinematic camera stays out of walls, films you instead of cave walls indoors and underground, and stays on you while you fish.",
+        "Stand still for a minute while a boombox plays and the cinematic camera fades in.",
+        "The idle cinematic now waits 15 minutes on a fresh install too, instead of 30 seconds.",
+        "The Holy Lootbox tooltip is short: what it is and which key opens it.",
+        "Punching loot out of an invisible item frame in a dungeon no longer drops a spare item frame.",
+        "A chest you had open no longer looks open when you come back after a teleport.",
+        "A boombox in your off hand is no longer set down by accident when you right-click a block.",
+        "R on an empty slot sorts without showing a recipe, even when the sorted item lands there a moment later.",
+        "Cancel buttons are grey now, so only the dangerous choice is red.",
+        "The Tab list is tidier, with lines of even width.",
+        "Food now shrinks bite by bite while you eat it, Farmer's Delight meals included (two resource packs, on by default).",
+        "Respawning after a death no longer fades in through the panorama."
+      ],
+      "removed": [],
+      "updated": []
+    },
+    {
+      "version": "1.9.0",
+      "date": "2026-10-09",
+      "summary": "Homes, parties, trophy fish you can see and a fresh new look.",
+      "added": [
+        "Open /homes to save, rename or visit your three starter homes.",
+        "Use /party or /group to manage your party and see your teammates' health on wide, easy-to-read bars.",
+        "Click a rally card with chat open to request travel to its author. They choose whether to accept.",
+        "Relic lanterns, the travel staff and the wanderer's circlet now have useful bonuses.",
+        "Trophy fish look as big as they weigh, from a hand-sized Rare to a huge Legendary, and take on their rarity colour: in your hand, on the ground, in frames and on the cutting board, with a rarity glow and the weight right on the inventory icon. Fish of 10 kg and more are lifted over your head with both hands, so the off hand stays free of anything else meanwhile.",
+        "New ultra-rare Mythic fish: 40 kg and up, a red name, and the whole server hears about it.",
+        "Legendary and Mythic names shimmer in chat, in tooltips and even in death messages when someone finishes you off with a fish.",
+        "Fish weigh by rarity: Rare 1-2.99 kg, Epic 3-19.99 kg, Legendary 20-40 kg. About one trophy in 250 comes up Shiny, with stronger effects, its own jingle and extra sparkles.",
+        "Rare catches get a personal card above the hotbar with a chime. Use /catchcards off to silence them.",
+        "Boomboxes work in water and stay on the same station after a meal. Six can be powered per chunk, with six audio streams across the server.",
+        "Armor now looks 3D on you and everyone else, dyes and trims included (3D Armor). Gameplay stays the same.",
+        "Saved skins return on rejoin; maps and statistics use your selected skin with clearer guides and layouts.",
+        "Celebration fireworks from events, daily gifts and secret codes look and sound the same but never hurt anyone.",
+        "The secret code of the day changes at midnight Riga time and needs 20 minutes of active play that day (new players: 2 hours in total first).",
+        "On the world map, right-click a player to send them a /tpa request; admin-only teleports stay hidden.",
+        "Your death marker on the map disappears by itself once all the items you dropped are picked up or gone.",
+        "Each kind of trophy fish does its own thing: effects when eaten (some bite back) and bonuses while held, all listed in the tooltip. Cooking keeps the stats and makes effects last longer. On the cutting board heavier fish give more slices over several cuts (the board shows how many cuts are left, and a half-cut fish fills you up less), and every slice keeps the rarity, the Shiny star and a share of the effects. Bigger fish fill you up more.",
+        "Fresh boombox: a flat icon in your inventory, a 3D boombox you carry at your hip by the handle that swings as you walk and turn, speakers that pulse with the music and notes that pop on the beat.",
+        "Entering a structure (villages, dungeons, Ancient Cities) shows its name; zone titles are colour-coded and easier to read.",
+        "Login screen, party panel, catch and reward cards and menus share a sharper black-and-gold Holy Lois look: yes-buttons are green, cancel and delete are red, menus fit their content, and the daily reward card fades in above the hotbar with the Holy Lootbox in sight all week.",
+        "Smoother animations: maps held up in front of you, food at your mouth while eating and lanterns that swing smoothly, in first and third person.",
+        "The AFK camera now starts a few seconds after you cast a line or when you are marked AFK, not after 30 seconds of standing still.",
+        "Chests no longer replay their closing animation when you look back at them.",
+        "Your party's marker through walls sits on their head, and elytra flight feels smoother.",
+        "Enter confirms login, register, home names and party invites; alt-tab no longer pauses the game.",
+        "Joining shows the resource download on the loading bar with a short status line instead of a corner popup.",
+        "Fish of Thieves tropical islands and fruit trees no longer appear in new land, so the world keeps its vanilla look.",
+        "Fishy Business counts Fish of Thieves fish too, and the illager camp achievement is now called Find an Illager Camp.",
+        "The way in is one smooth scene: our own panorama on the title screen, while connecting and behind the login form, then a soft fade into the world. The title screen has a Holy Lois: Reborn button that joins straight away.",
+        "Enter works in every form again, and Esc on the login screen asks whether to leave the server.",
+        "The day-7 Holy Lootbox is its own gold block with the Holy Lois logo, like the one on the website, and bursts open with gold sparks.",
+        "A boombox playing in your hand pumps its speakers and pops notes on the beat too, and lanterns in hand swing smoothly like the boombox."
+      ],
+      "removed": [],
+      "updated": []
+    },
+    {
+      "version": "1.8.3",
+      "date": "2026-10-08",
+      "summary": "Keep your name and progress, with smoother login and inventory controls.",
+      "added": [
+        "Quick start accepts valid names without a Minecraft ownership check. Existing Holy Lois accounts still need their server password.",
+        "Launcher setup keeps every shortcut option reachable while you enter your name.",
+        "Admin-requested name changes keep your inventory, homes and progress. Previous names stay protected.",
+        "Recover a server password through a private form and one-use code from an admin.",
+        "Login no longer triggers false flying kicks, and account changes cannot bypass combat restrictions.",
+        "R sorts from an empty slot without opening a recipe when an item moves under the cursor.",
+        "Matching runestones stack more reliably when taken from chests. Different special variants stay separate."
+      ],
+      "removed": [],
+      "updated": []
+    },
+    {
+      "version": "1.8.2",
+      "date": "2026-10-07",
+      "summary": "Party up, find your friends, and get back to the adventure.",
+      "added": [],
+      "removed": [],
+      "updated": [
+        "Party members are protected from friendly fire, with an optional health and food panel.",
+        "Use /rally to share a meeting point with your party for 90 seconds.",
+        "Daily supplies appear in a clear reward card, with daily coins claimed through their existing reward system.",
+        "Voice chat can recover its connection after login; /voicefix requests another attempt.",
+        "Cleaner login messages and matching release news across the website and launcher."
+      ]
+    },
+    {
+      "version": "1.8.1",
+      "date": "2026-10-07",
+      "summary": "Relics survive placement, crate rewards work, and combat teleports stay blocked.",
+      "added": [],
+      "removed": [],
+      "updated": [
+        "Place and recover relic lanterns with their original name, lore and components, including after a server restart",
+        "Fishing Crates compatibility: intended enchantments, stack counts and loot conditions work on Minecraft 26.3",
+        "Combat checks cover typed commands, aliases, accepted requests and delayed teleports",
+        "Login and registration suppress world audio while keeping interface clicks and personal volume settings",
+        "First-person body remains active with held tools; aiming pose aligns with the camera without changing saved settings",
+        "Singleplayer world preparation avoids the installed REI shared-tag reload race",
+        "Clearer claim protection messages in English, Russian and Latvian",
+        "Owner and test accounts are excluded from statistics and Tab rankings without deleting game progress",
+        "Claim permissions cover placed-boombox controls and protected-mob pushing/damage; at most two placed speakers play per chunk",
+        "Selected server skins supply statistics head images; skin storage stays with SkinsRestorer",
+        "The Minecraft window icon uses the largest handmade image as its base"
+      ]
+    },
+    {
+      "version": "1.8.0",
+      "date": "2026-10-06",
+      "summary": "Fishing on Holy Lois: new fish, loot crates on the hook, legends hidden in chests, and every fish you catch has a size.",
+      "added": [
+        "Fish of Thieves 26.3.0.1-fabric: ten kinds of fish in many colours, each with its own waters (biomes, night, storms)",
+        "Fishing Crates 1.3.1: now and then a crate comes up on the hook",
+        "Fish sizes: every fish is Common, Uncommon, Rare, Epic or Legendary. Rare and better keep their weight in kg and your name and do not stack, so they are trophies. A Legendary catch is announced to everyone",
+        "Legends: rare named items with old inscriptions in dungeon, tavern and town chests, some only from the sea. Each belongs to a legend; find a whole set for an achievement",
+        "Fishing treasure can be a message in a bottle or a map to buried treasure",
+        "New achievements: Touched by Legend, one per legend, Message in a Bottle, Fish Story and The One That Didn't Get Away"
+      ],
+      "removed": [],
+      "updated": [
+        "Holy Lois Extras 1.6.0: legends, fishing treasure and fish sizes on the server; the mod check always lets the game's own built-in parts through"
+      ]
+    },
+    {
+      "version": "1.7.11",
+      "date": "2026-10-05",
+      "summary": "Quick Play is removed: it never joined the server by itself. Play opens your Minecraft launcher, then join Holy Lois from Multiplayer.",
+      "added": [],
+      "removed": [
+        "Quick Play (launcher 1.2.6 and Holy Lois Extras 1.5.0): in testing the game never joined by itself, so Play did the same as before. Launcher 1.2.7 drops the setting and deletes the leftover holylois-quickplay.json"
+      ],
+      "updated": [
+        "Holy Lois Extras 1.5.1 without the Quick Play part. A real one-click start, where the launcher starts the game itself, is coming later"
+      ]
+    },
+    {
+      "version": "1.7.10",
+      "date": "2026-10-05",
+      "summary": "Quick Play: the launcher now sends you straight into Holy Lois. AFK time stops counting, new icons and a hidden daily code.",
+      "added": [
+        "Quick Play: click Play and the game joins Holy Lois by itself from the title screen, for premium and offline accounts (Settings in the launcher: Quick Play or Standard)",
+        "Launcher 1.2.6: closes Minecraft and its launcher for you when an update needs it, after you press Agree",
+        "/redeem CODE: a secret code of the day is hidden somewhere on holylois.com. One prize per player per day",
+        "New icons for the Minecraft window and the launcher"
+      ],
+      "removed": [],
+      "updated": [
+        "AFK time no longer counts as playing: achievements, land claims, leaderboards, stats and the Tab list skip it",
+        "World generation no longer overloads the server while the border grows"
+      ]
+    },
+    {
+      "version": "1.7.9",
+      "date": "2026-10-05",
+      "summary": "A bigger, bolder crown for the Minecraft window icon and a greener Play button in the launcher.",
+      "added": [],
+      "removed": [],
+      "updated": [
+        "The Minecraft window and taskbar icon is bigger: the crown now fills the whole icon, with wider battlements like the logo",
+        "Launcher 1.2.5: a stronger green Play button and the same bigger crown icon"
+      ]
+    },
+    {
+      "version": "1.7.8",
+      "date": "2026-10-04",
+      "summary": "A sharp new crown icon on the game window, a server that only lets the Holy Lois pack in, and clearer dungeon achievements.",
+      "added": [
+        "The server checks that everyone plays the Holy Lois pack: a player with extra mods is turned away with a message that says how to fix it. Shaders, resource packs and your own settings stay yours",
+        "Launcher Play button: moves extra mods out of the Holy Lois folder (kept, not deleted), repairs changed pack files and switches the pack resource packs back on"
+      ],
+      "removed": [],
+      "updated": [
+        "The Minecraft window and taskbar icon is now the Holy Lois crown, drawn pixel-perfect so it is crisp at every size",
+        "New server icon in the multiplayer list",
+        "Clearer achievement texts for Discoverer, Dungeon Delver, Deeper Still and Odd Pillar"
+      ]
+    },
+    {
+      "version": "1.7.7",
+      "date": "2026-10-04",
+      "summary": "Fixes from the 1.7.6 test: the first-person body can sink into a wall a little, a clear view in bed, dynamic lights that follow your shader setting, and a friendlier tool swap line.",
+      "added": [],
+      "removed": [],
+      "updated": [
+        "Tool swap says \"Switched to Iron Pickaxe\"",
+        "First person: the body may sink into a wall a little instead of being pushed all the way forward",
+        "In bed the camera is lifted a little above the pillow so your eyes are not inside your head",
+        "Dynamic lights follow the shader state: with a shader pack on, the first-person light is off (the shader lights what you hold) and dropped torches and mobs still glow; with shaders off, dynamic lights are fully on, including the first-person light. If they were switched off, they are switched back on"
+      ]
+    },
+    {
+      "version": "1.7.6",
+      "date": "2026-10-04",
+      "summary": "Dungeon achievements, a boombox that reaches much further, tool swaps that leave your enchanted tools alone and a handful of fixes.",
+      "added": [
+        "Server: every dungeon (small, medium, large, obelisks) is announced when someone first finds it, with new achievements: Dungeon Delver, Deeper Still, Dungeon Master and Odd Pillar",
+        "Server: dungeon chests can now drop Runeforged runes, the treasure rooms the best ones"
+      ],
+      "removed": [],
+      "updated": [
+        "Boombox: the range now goes from 16 blocks (volume 1) to 48 blocks (volume 10)",
+        "A broken tool is replaced by an unenchanted spare of the same kind (lowest material first). Enchanted tools are never swapped in for you",
+        "R on an empty slot sorts without also opening a recipe",
+        "First person: the body steps forward when a wall is behind you and stays hidden while you sleep",
+        "Torches light yellow with a shader pack on (dynamic lights pause while shaders are on and come back when they are off)",
+        "Holy Lois mods now show the logo, author and links in Mod Menu",
+        "Server list line shortened so it fits"
+      ]
+    },
+    {
+      "version": "1.7.5",
+      "date": "2026-10-04",
+      "summary": "Boombox volume and new stations, a smarter R key and tool swaps, /home picks your main home, portals that bring you back and a bigger world.",
+      "added": [
+        "Boombox: sneak + scroll changes the volume (1-10, louder also reaches further), music notes float while it plays, and 6 new stations: dubstep, drum and bass, trap, lo-fi, hardstyle and techno",
+        "Crown window icon and the Holy Lois: Reborn window title",
+        "Server: /structures tells you which structure you are standing in",
+        "Server: an outdated pack gets a clear \"update in the Holy Lois launcher\" message instead of errors"
+      ],
+      "removed": [
+        "Server: the recovery compass recipe (your death point is on the minimap)"
+      ],
+      "updated": [
+        "R on an item shows its recipe, R on an empty slot sorts, never both",
+        "A broken tool is replaced by the same kind of tool, unenchanted and most worn first, with a soft chime instead of the alarm",
+        "Enchantment descriptions show only while you hold Shift",
+        "No more flickering lines between glass blocks with shaders",
+        "First person: the body sits a little further forward and stays out of view while you sleep",
+        "The game keeps 30 FPS in the background (was 1) and the recipe list scrolls instead of using pages",
+        "Clicking a command in chat (tpa accept, homes, warps) runs it right away without the confirm screen",
+        "Server: with several homes, /home goes to the one named home (any capitals); names that differ only in capitals are refused, and /Home works too",
+        "Server: walking back through a Nether portal takes you to the portal you came from",
+        "Server: world border 20000 (10000 blocks out from the centre); the land is pre-generated while the server is empty and the web map follows the border",
+        "Tab shows the player count like the server list",
+        "Correction: the world map opens with J (the 1.7.4 notes said M). Claiming needs no team; name your land with ' then Player config then Claimed Area Name"
+      ]
+    }
+  ],
+  "applyDefaultsOnUpdate": true
+}

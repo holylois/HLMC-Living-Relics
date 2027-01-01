@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "holylois-onboarding",
+  "version": "1.12.3",
+  "name": "Holy Lois Onboarding",
+  "description": "Server login, claim-safe random placement and /rtp, land claims shop (/claims), combat tag, death-loot grace period, death coordinates, welcome messages, Tab leaderboards, structure discoveries, daily gifts, AFK time that does not count as played, a quiet owner, the daily secret code (/redeem), /donate, /support and /report for Holy Lois: Reborn",
+  "authors": [
+    "Holy Lois"
+  ],
+  "contact": {
+    "homepage": "https://holylois.com",
+    "sources": "https://github.com/holylois/HLMC-Reborn-Packaging-Lab",
+    "issues": "https://holylois.com/support"
+  },
+  "icon": "icon.png",
+  "environment": "server",
+  "license": "MIT",
+  "entrypoints": {
+    "main": [
+      "holylois.HolyLois"
+    ]
+  },
+  "depends": {
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabricloader": ">=0.19.5",
+    "fabric-api": "*",
+    "easyauth": "3.4.4",
+    "holylois-extras": ">=1.8.0"
+  },
+  "recommends": {
+    "openpartiesandclaims": "*"
+  },
+  "mixins": [
+    "holylois-onboarding.mixins.json"
+  ],
+  "suggests": {
+    "placeholder-api": "*",
+    "economycraft": "*"
+  },
+  "custom": {
+    "modmenu": {
+      "links": {
+        "modmenu.discord": "https://holylois.com/discord",
+        "modmenu.donate": "https://holylois.com/donate"
+      }
+    }
+  }
+}
